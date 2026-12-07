@@ -1,0 +1,2 @@
+[webservers]
+ansible-node ansible_host=127.0.0.1 ansible_port=2225 ansible_user=ansible ansible_ssh_private_key_file=~/.ssh/devops_ansible_key ansible_ssh_common_args='-o StrictHostKeyChecking=no'
